@@ -1,12 +1,12 @@
 import { Routes, Route, Link } from 'react-router-dom';
-import Home from './pages/Home';
-import EventDetails from './pages/EventDetails';
-import CreateEvent from './pages/CreateEvent';
-import Login from './pages/Login';
-import Register from './pages/Register';
+import Home from './pages/Home.jsx';
+import EventDetails from './pages/EventDetails.jsx';
+import CreateEvent from './pages/CreateEvent.jsx';
+import Login from './pages/Login.jsx';
+import Register from './pages/Register.jsx';
 import ProtectedRoute from './components/ProtectedRoute';
 import { useAuth } from './AuthContext';
-import Predict from './pages/Predict';
+import Predict from './pages/Predict.jsx';
 
 export default function App() {
   const { user, logout } = useAuth();
